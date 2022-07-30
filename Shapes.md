@@ -5,6 +5,14 @@ Included in the directory prototyper/shapes are several svgs you can use as text
 Outlines may not be visible depending on if you are in dark mode.  
 ![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/circle.svg)  
 ![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/circle_outline.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/triangle.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/triangle_outline.svg)  
 ![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/square.svg)  
 ![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/square_outline.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/heptagon.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/heptagon_outline.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/hexagon.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/hexagon_outline.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/octagon.svg)  
+![](https://github.com/FireSquid6/prototyper/blob/main/addons/prototyper/shapes/octagon_outline.svg)  
 
